@@ -1,5 +1,5 @@
 {
-  "_actualizado": "2026-12-08T20:36:38.100Z",
+  "_actualizado": "2026-12-14T21:30:18.755Z",
   "jamon cocido paladini": 11900,
   "salame milan calchaqui": 16500,
   "jamon cocido calchaqui": 12190,
@@ -7,20 +7,20 @@
   "jamon cocido sadia": 12100,
   "salame milan el nahuel": 14190,
   "jamon cocido 214": 11440,
-  "salame milan miguez": 11970,
+  "salame milan miguez": 12390,
   "j. cocido barril luvianka": 8050,
   "salame milan champion": 18150,
   "j. cocido barril cabana": 8610,
   "salame milan imperiale": 9360,
-  "j. cocido arivan": 6590,
-  "salame cantimpalo miguez": 11970,
+  "j. cocido arivan": 7000,
+  "salame cantimpalo miguez": 12390,
   "jamon cocido 266": 9560,
   "salamines miguez": 14800,
   "jamon cocido cosenza": 6300,
   "salamines 214": 21310,
   "jamon natural graseto": 13100,
-  "longaniza baston miguez": 14950,
-  "jamon natural don jose": 8440,
+  "longaniza baston miguez": 14800,
+  "jamon natural don jose": 8690,
   "longaniza baston 214": 22080,
   "jamon natural jonelli": 7900,
   "chorizo colorado 214": 22880,
@@ -30,6 +30,7 @@
   "salame de cerdo c. austral": 16830,
   "jamon natural 266": 14400,
   "salame fuet bocatti": 5200,
+  "jamon barril don jose": 7300,
   "salame spianatta el nahuel": 27900,
   "salame milan el familiar": 13600,
   "paleta cocida calchaqui": 10200,
@@ -39,7 +40,7 @@
   "paleta cocida luvianka": 7100,
   "mortadela bocha luvianka": 7330,
   "paleta cocida barolo": 6880,
-  "mortadela bocha miguez": 8720,
+  "mortadela bocha miguez": 9050,
   "paleta vaina calchaqui": 10500,
   "mortadela bocha champion": 7500,
   "paleta centurion": 6050,
@@ -61,8 +62,9 @@
   "lomo bocatti": 22660,
   "j crudo listo don jose": 22700,
   "lomo horneado luvianka": 14200,
-  "j crudo c/cuero 4718": 20320,
+  "j crudo c/cuero 4718": 20800,
   "lomo ahumado luvianka": 14200,
+  "jamon crudo sol de avellaneda": 17900,
   "lomo ahumado 266": 14500,
   "panceta ahumada calchaqui": 19600,
   "ac. verdes 0 x 2 kg": 13800,
@@ -80,8 +82,8 @@
   "matambre carne serrano": 33390,
   "ac. verdes rodajas x 4 kg": 30430,
   "ac. verdes 0 x 5 kg": 29330,
-  "matambre carne imperial": 20600,
-  "ac. verdes pizzera x 5 kg": 25200,
+  "matambre carne imperial": 21500,
+  "ac. verdes pizzera x 5 kg": 25300,
   "matambre pollo imperial": 20500,
   "ac. negra 0 x 2 kg": 20700,
   "fiambre de pollo 214": 12320,
@@ -108,17 +110,17 @@
   "batata c/cacao lata x 5 kg": 13500,
   "lupines x 2 kg": 11270,
   "membrillo lata x 5 kg": 16400,
-  "batata en lata x 5kg": 17850,
-  "batata c/cacao lata x 5kg": 17850,
+  "batata en lata x 5kg": 18390,
+  "batata c/cacao lata x 5kg": 18390,
   "membrillo en lata x 5kg": 21900,
   "p. bombon esnaola x 5kg": 39200,
-  "batata c/guinda x 5kg": 25700,
+  "batata c/guinda x 5kg": 26500,
   "q. cremoso barraza": 8690,
   "holanda cayelac": 15400,
   "q. cremoso punta del agua": 8900,
   "pategras paulina": 21420,
   "q. cremoso la paulina": 8670,
-  "mar del plata doble a": 10900,
+  "holanda doble a": 11500,
   "q. cremoso alma lactea": 6600,
   "mar del plata maria luisa": 13300,
   "q. cremoso el faisan": 7660,
@@ -147,22 +149,23 @@
   "queso atuel santa rosa": 26420,
   "muzzarella lucrecia": 9130,
   "muzzarella el gauchito plancha": 9500,
-  "sardo fresco santa lucia": 7900,
-  "sardo semi santa lucia": 8700,
-  "sardo duro santa lucia": 14400,
+  "sardo fresco santa lucia": 8200,
+  "sardo semi santa lucia": 9000,
+  "sardo duro santa lucia": 14800,
   "barra punta del agua": 11000,
   "parmesano melincue": 18000,
   "muzzarella cabana cilindro": 7400,
+  "sardo duro lucrecia": 14400,
   "barra rondo": 8630,
   "sardo santa rosa": 31400,
   "barra la tarantela": 9370,
-  "provolin santa lucia": 9800,
+  "provolin santa lucia": 10100,
   "barra lucrecia": 9600,
   "provolone cayelac": 16140,
   "barra alma lactea": 8630,
-  "romanito santa lucia": 10200,
+  "romanito santa lucia": 10500,
   "barra la paulina": 12350,
-  "reggianito santa lucia": 14400,
+  "reggianito santa lucia": 14800,
   "barra lactear": 16300,
   "fiambrin spalem": 8900,
   "reggianito melincue": 17500,
@@ -172,7 +175,9 @@
   "cheddar serenisima": 15470,
   "cheddar cayelac": 13300,
   "ricota la nina": 3300,
+  "barra sancor": 13800,
   "ricota trelau": 3900,
+  "cheddar spalem": 9970,
   "manteca x 100 tonadita": 1510,
   "manteca x 200 tonadita": 2870,
   "fainalind display": 13900,
@@ -181,7 +186,7 @@
   "grasa porcina esani x 500 gr": 2410,
   "levadura levex 10 x 50 gr": 5500,
   "levadura levex seca": 15500,
-  "tapa rotisera sabroricas": 2520,
+  "tapa rotisera sabroricas": 2530,
   "mayonesa hellmans x 2.9 kg": 14490,
   "harina caserita 000 x 1 kg": 800,
   "mayonesa natura x 2.9 kg": 13210,
@@ -210,30 +215,30 @@
   "morron rey de reyes x 800 gr": 3990,
   "barbacoa danica x 3kg": 12310,
   "palmitos cumana x 800 gr": 3100,
-  "arvejas cumana x 850 gr": 2070,
-  "morron cumana x 2.5 kg": 12450,
+  "arvejas cumana x 850 gr": 2190,
+  "morron cumana x 2.5 kg": 13080,
   "atun cumana entero x 1.88 kg": 28050,
   "mayonesa hellmans x 8 gr": 15180,
-  "morron cumana x750gr": 4350,
+  "morron cumana x750gr": 4570,
   "mayonesa danica x 8 gr": 8750,
   "durazno rio salado x 850 gr": 3240,
   "mayonesa menoyo x 8 gr": 9930,
-  "durazno cumana x 820 gr": 3790,
+  "durazno cumana x 820 gr": 4210,
   "mostaza savora x 8 gr": 12700,
   "anana cumana rod x 836 gr": 5280,
   "mostaza danica x 8 gr": 8630,
   "anana cumana rod x 3 kg": 18390,
   "ketchup hellmans x 8 gr": 15230,
-  "coctel cumana x 820 gr": 4740,
+  "coctel cumana x 820 gr": 5610,
   "ketchup danica x 8 gr": 10140,
-  "choclo cumana grano x 820 gr": 3120,
+  "choclo cumana grano x 820 gr": 3670,
   "sal fina insya 1000 unid": 7690,
   "choclo cumana grano x2.95 kg": 10690,
   "azucar insya x 800 unid": 12810,
   "edulcorante insya x 400 ud": 6410,
   "aceite insya maiz 200x7cc": 14090,
   "vinagre insya 200 x 7 cc": 8970,
-  "ac girasol x 5 lts casaliva": 20330,
+  "ac girasol x 5 lts casaliva": 20830,
   "ac girasol x 5 lt don hugo": 14830,
   "ac fritomac x 5 lt (p/freir)": 18590,
   "ac oliva r de leon x 500 cc": 3570,
@@ -245,45 +250,45 @@
   "aceto balsamico x 3 lts": 18460,
   "aceto balsamico x 500 cc": 3280,
   "leche larga vida x1lt ilolai": 1920,
-  "adobo p/pizza x 1 kg": 11730,
+  "adobo p/pizza x 1 kg": 12440,
   "crema x 5 lts ramolac": 46180,
-  "aji molido x 1 kg": 12610,
+  "aji molido x 1 kg": 13360,
   "d. de leche x 5 kg ramolac": 22770,
-  "ajo en polvo x 500 gr": 6600,
+  "ajo en polvo x 500 gr": 7260,
   "cheddar x 3.5 kg milkaut": 40360,
-  "ajo granulado x 500 gr": 9390,
+  "ajo granulado x 500 gr": 10330,
   "cheddar x 3 kg tonadita": 26210,
-  "azucar impalpable x 1 kg": 4000,
+  "azucar impalpable x 1 kg": 4400,
   "cheddar x 3 kg spalem": 21080,
-  "bicarbonato de sodio x 50 gr": 330,
+  "bicarbonato de sodio x 50 gr": 350,
   "cheddar feteado milkaut": 48170,
-  "chimichurri x 500 gr": 6150,
+  "chimichurri x 500 gr": 6760,
   "cheddar feteado tonadita": 26510,
-  "clavo de olor x 10 gr": 1170,
+  "clavo de olor x 10 gr": 1240,
   "manteca pilon x 2,5 kg": 28770,
-  "coco rallado x500gr": 9620,
+  "coco rallado x500gr": 10200,
   "q crema milkaut x 3,5 kg": 31130,
-  "comino molido x 500": 6240,
+  "comino molido x 500": 6610,
   "q crema tonadita x 3 kg": 23210,
-  "condimento p/arroz x 500 gr": 7820,
+  "condimento p/arroz x 500 gr": 8290,
   "q patagonia p/sushi x 3 kg": 29240,
-  "curcuma x 500 gr": 8960,
-  "curry x1kg": 13270,
-  "nuez moscada molida x500 gr": 18190,
-  "nuez moscada entera x500 gr": 37420,
-  "oregano x 1 kg": 11300,
+  "curcuma x 500 gr": 9860,
+  "curry x1kg": 14060,
+  "nuez moscada molida x500 gr": 19280,
+  "nuez moscada entera x500 gr": 41160,
+  "oregano x 1 kg": 13560,
   "d.vicente caserito x 500 gr": 3260,
-  "pimenton ahumado x1kg": 14840,
+  "pimenton ahumado x1kg": 15730,
   "d.vicente fettuccini x500gr": 3260,
-  "pimenton selec. x 1 kg": 11560,
+  "pimenton selec. x 1 kg": 12260,
   "d.vicente tallarin x 500 gr": 3260,
-  "pimienta bca/mol x 500 gr": 33930,
+  "pimienta bca/mol x 500 gr": 35970,
   "d.vicente tirabuzon x500gr": 3260,
-  "pimienta neg/mol x 500 gr": 19490,
+  "pimienta neg/mol x 500 gr": 20660,
   "lucchetti ave maria x500gr": 1600,
-  "polvo p/hornear 50x50": 470,
+  "polvo p/hornear 50x50": 4150,
   "lucchetti c.d.angel x500gr": 2280,
-  "provenzal x 1 kg": 17010,
+  "provenzal x 1 kg": 18710,
   "lucchetti codito x 500 gr": 1480,
   "sal fina celusal x 500": 1350,
   "lucchetti dedalito x 500 gr": 1480,
@@ -339,7 +344,7 @@
     ],
     [
       "Salame milán Miguez",
-      11970,
+      12390,
       "SALAMES Y SALAMINES"
     ],
     [
@@ -364,12 +369,12 @@
     ],
     [
       "J. cocido Arivan",
-      6590,
+      7000,
       "JAMONES"
     ],
     [
       "Salame cantimpalo Miguez",
-      11970,
+      12390,
       "SALAMES Y SALAMINES"
     ],
     [
@@ -399,12 +404,12 @@
     ],
     [
       "Longaniza bastón Miguez",
-      14950,
+      14800,
       "SALAMES Y SALAMINES"
     ],
     [
       "Jamón natural Don José",
-      8440,
+      8690,
       "JAMONES"
     ],
     [
@@ -453,6 +458,11 @@
       "SALAMES Y SALAMINES"
     ],
     [
+      "Jamón barril Don José",
+      7300,
+      "JAMONES"
+    ],
+    [
       "Salame spianatta el nahuel",
       27900,
       "SALAMES Y SALAMINES"
@@ -499,7 +509,7 @@
     ],
     [
       "Mortadela bocha Miguez",
-      8720,
+      9050,
       "MORTADELAS"
     ],
     [
@@ -614,13 +624,18 @@
     ],
     [
       "J crudo c/cuero 4718",
-      20320,
+      20800,
       "JAMON CRUDO"
     ],
     [
       "Lomo ahumado Luvianka",
       14200,
       "BONDIOLAS Y LOMOS"
+    ],
+    [
+      "Jamón crudo Sol de Avellaneda",
+      17900,
+      "JAMON CRUDO"
     ],
     [
       "Lomo ahumado 266",
@@ -709,12 +724,12 @@
     ],
     [
       "Matambre carne imperial",
-      20600,
+      21500,
       "MATAMBRES"
     ],
     [
       "Ac. Verdes pizzera x 5 kg",
-      25200,
+      25300,
       "ENCURTIDOS"
     ],
     [
@@ -879,12 +894,12 @@
     ],
     [
       "Batata en lata x 5kg",
-      17850,
+      18390,
       "DULCES ESNAOLA"
     ],
     [
       "Batata c/cacao lata x 5kg",
-      17850,
+      18390,
       "DULCES ESNAOLA"
     ],
     [
@@ -904,7 +919,7 @@
     ],
     [
       "Batata c/guinda x 5kg",
-      25700,
+      26500,
       "DULCES ESNAOLA"
     ],
     [
@@ -933,8 +948,8 @@
       "QUESOS BLANDOS"
     ],
     [
-      "Mar del plata doble A",
-      10900,
+      "Holanda doble A",
+      11500,
       "QUESOS POSTRE"
     ],
     [
@@ -1079,17 +1094,17 @@
     ],
     [
       "Sardo fresco Santa Lucía",
-      7900,
+      8200,
       "QUESOS DUROS"
     ],
     [
       "Sardo semi Santa Lucía",
-      8700,
+      9000,
       "QUESOS DUROS"
     ],
     [
       "Sardo duro Santa Lucía",
-      14400,
+      14800,
       "QUESOS DUROS"
     ],
     [
@@ -1108,6 +1123,11 @@
       "QUESOS EN BARRA"
     ],
     [
+      "Sardo duro Lucrecia",
+      14400,
+      "QUESOS DUROS"
+    ],
+    [
       "Barra Rondo",
       8630,
       "QUESOS EN BARRA"
@@ -1124,7 +1144,7 @@
     ],
     [
       "Provolin Santa lucía",
-      9800,
+      10100,
       "QUESOS DUROS"
     ],
     [
@@ -1144,7 +1164,7 @@
     ],
     [
       "Romanito Santa Lucía",
-      10200,
+      10500,
       "QUESOS DUROS"
     ],
     [
@@ -1154,7 +1174,7 @@
     ],
     [
       "Reggianito Santa Lucía",
-      14400,
+      14800,
       "QUESOS DUROS"
     ],
     [
@@ -1203,9 +1223,19 @@
       "VARIOS (2)"
     ],
     [
+      "Barra Sancor",
+      13800,
+      "QUESOS EN BARRA"
+    ],
+    [
       "Ricota Trelau",
       3900,
       "VARIOS (2)"
+    ],
+    [
+      "Cheddar Spalem",
+      9970,
+      "QUESOS EN BARRA"
     ],
     [
       "Manteca x 100 tonadita",
@@ -1249,7 +1279,7 @@
     ],
     [
       "Tapa rotisera sabroricas",
-      2520,
+      2530,
       "VARIOS (2)"
     ],
     [
@@ -1394,12 +1424,12 @@
     ],
     [
       "Arvejas cumaná x 850 gr",
-      2070,
+      2190,
       "ENLATADOS"
     ],
     [
       "Morrón cumaná x 2.5 kg",
-      12450,
+      13080,
       "ENLATADOS"
     ],
     [
@@ -1414,7 +1444,7 @@
     ],
     [
       "Morron cumana x750gr",
-      4350,
+      4570,
       "ENLATADOS"
     ],
     [
@@ -1434,7 +1464,7 @@
     ],
     [
       "Durazno cumaná x 820 gr",
-      3790,
+      4210,
       "ENLATADOS"
     ],
     [
@@ -1464,7 +1494,7 @@
     ],
     [
       "Coctel cumaná x 820 gr",
-      4740,
+      5610,
       "ENLATADOS"
     ],
     [
@@ -1474,7 +1504,7 @@
     ],
     [
       "Choclo Cumaná grano x 820 gr",
-      3120,
+      3670,
       "ENLATADOS"
     ],
     [
@@ -1509,7 +1539,7 @@
     ],
     [
       "Ac girasol x 5 lts casaliva",
-      20330,
+      20830,
       "ACEITES Y VINAGRES"
     ],
     [
@@ -1569,7 +1599,7 @@
     ],
     [
       "Adobo p/pizza x 1 kg",
-      11730,
+      12440,
       "CONDIMENTOS CENTURION"
     ],
     [
@@ -1579,7 +1609,7 @@
     ],
     [
       "Aji molido x 1 kg",
-      12610,
+      13360,
       "CONDIMENTOS CENTURION"
     ],
     [
@@ -1589,7 +1619,7 @@
     ],
     [
       "Ajo en polvo x 500 gr",
-      6600,
+      7260,
       "CONDIMENTOS CENTURION"
     ],
     [
@@ -1599,7 +1629,7 @@
     ],
     [
       "Ajo granulado x 500 gr",
-      9390,
+      10330,
       "CONDIMENTOS CENTURION"
     ],
     [
@@ -1609,7 +1639,7 @@
     ],
     [
       "Azucar impalpable x 1 kg",
-      4000,
+      4400,
       "CONDIMENTOS CENTURION"
     ],
     [
@@ -1619,7 +1649,7 @@
     ],
     [
       "Bicarbonato de sodio x 50 gr",
-      330,
+      350,
       "CONDIMENTOS CENTURION"
     ],
     [
@@ -1629,7 +1659,7 @@
     ],
     [
       "Chimichurri x 500 gr",
-      6150,
+      6760,
       "CONDIMENTOS CENTURION"
     ],
     [
@@ -1639,7 +1669,7 @@
     ],
     [
       "Clavo de olor x 10 gr",
-      1170,
+      1240,
       "CONDIMENTOS CENTURION"
     ],
     [
@@ -1649,7 +1679,7 @@
     ],
     [
       "Coco rallado x500gr",
-      9620,
+      10200,
       "CONDIMENTOS CENTURION"
     ],
     [
@@ -1659,7 +1689,7 @@
     ],
     [
       "Comino molido x 500",
-      6240,
+      6610,
       "CONDIMENTOS CENTURION"
     ],
     [
@@ -1669,7 +1699,7 @@
     ],
     [
       "Condimento p/arroz x 500 gr",
-      7820,
+      8290,
       "CONDIMENTOS CENTURION"
     ],
     [
@@ -1679,27 +1709,27 @@
     ],
     [
       "Curcuma x 500 gr",
-      8960,
+      9860,
       "CONDIMENTOS CENTURION"
     ],
     [
       "Curry x1kg",
-      13270,
+      14060,
       "CONDIMENTOS CENTURION"
     ],
     [
       "Nuez moscada molida x500 gr",
-      18190,
+      19280,
       "CONDIMENTOS CENTURION"
     ],
     [
       "Nuez moscada entera x500 gr",
-      37420,
+      41160,
       "CONDIMENTOS CENTURION"
     ],
     [
       "Oregano x 1 kg",
-      11300,
+      13560,
       "CONDIMENTOS CENTURION"
     ],
     [
@@ -1709,7 +1739,7 @@
     ],
     [
       "Pimentón ahumado x1kg",
-      14840,
+      15730,
       "CONDIMENTOS CENTURION"
     ],
     [
@@ -1719,7 +1749,7 @@
     ],
     [
       "Pimenton selec. x 1 kg",
-      11560,
+      12260,
       "CONDIMENTOS CENTURION"
     ],
     [
@@ -1729,7 +1759,7 @@
     ],
     [
       "Pimienta bca/mol x 500 gr",
-      33930,
+      35970,
       "CONDIMENTOS CENTURION"
     ],
     [
@@ -1739,7 +1769,7 @@
     ],
     [
       "Pimienta neg/mol x 500 gr",
-      19490,
+      20660,
       "CONDIMENTOS CENTURION"
     ],
     [
@@ -1749,7 +1779,7 @@
     ],
     [
       "Polvo p/hornear 50x50",
-      470,
+      4150,
       "CONDIMENTOS CENTURION"
     ],
     [
@@ -1759,7 +1789,7 @@
     ],
     [
       "Provenzal x 1 kg",
-      17010,
+      18710,
       "CONDIMENTOS CENTURION"
     ],
     [
