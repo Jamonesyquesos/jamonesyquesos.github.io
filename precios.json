@@ -1,5 +1,5 @@
 {
-  "_actualizado": "2026-12-14T21:30:18.755Z",
+  "_actualizado": "2026-12-19T22:31:00.853Z",
   "jamon cocido paladini": 11900,
   "salame milan calchaqui": 16500,
   "jamon cocido calchaqui": 12190,
@@ -220,17 +220,17 @@
   "atun cumana entero x 1.88 kg": 28050,
   "mayonesa hellmans x 8 gr": 15180,
   "morron cumana x750gr": 4570,
-  "mayonesa danica x 8 gr": 8750,
+  "mayonesa danica x 8 gr": 8780,
   "durazno rio salado x 850 gr": 3240,
   "mayonesa menoyo x 8 gr": 9930,
   "durazno cumana x 820 gr": 4210,
   "mostaza savora x 8 gr": 12700,
   "anana cumana rod x 836 gr": 5280,
-  "mostaza danica x 8 gr": 8630,
+  "mostaza danica x 8 gr": 8660,
   "anana cumana rod x 3 kg": 18390,
   "ketchup hellmans x 8 gr": 15230,
   "coctel cumana x 820 gr": 5610,
-  "ketchup danica x 8 gr": 10140,
+  "ketchup danica x 8 gr": 10180,
   "choclo cumana grano x 820 gr": 3670,
   "sal fina insya 1000 unid": 7690,
   "choclo cumana grano x2.95 kg": 10690,
@@ -289,7 +289,7 @@
   "polvo p/hornear 50x50": 4150,
   "lucchetti c.d.angel x500gr": 2280,
   "provenzal x 1 kg": 18710,
-  "lucchetti codito x 500 gr": 1480,
+  "lucchetti codito x 500 gr": 1520,
   "sal fina celusal x 500": 1350,
   "lucchetti dedalito x 500 gr": 1480,
   "sal fina colosal x 500": 620,
@@ -297,15 +297,15 @@
   "sal gruesa celusal x 1 kg": 2120,
   "lucchetti monos x 500 gr": 2430,
   "sal gruesa colosal x 1 kg": 940,
-  "lucchetti mostachol x500gr": 1480,
+  "lucchetti mostachol x500gr": 1520,
   "sal entrefina celusal": 2120,
   "lucchetti municionesx500gr": 1520,
   "sal entrefina colosal": 900,
   "luc.nido fettuccini x 500 gr": 2230,
-  "luc. penne rigate x 500 gr": 1480,
-  "lucchetti spaghetti x500gr": 1480,
+  "luc. penne rigate x 500 gr": 1520,
+  "lucchetti spaghetti x500gr": 1520,
   "lucchetti tallarin x 500 gr": 1480,
-  "lucchetti tirabuzon x500gr": 1480,
+  "lucchetti tirabuzon x500gr": 1520,
   "_lista": [
     [
       "Jamón cocido Paladini",
@@ -1449,7 +1449,7 @@
     ],
     [
       "Mayonesa Danica x 8 gr",
-      8750,
+      8780,
       "INDIVIDUALES"
     ],
     [
@@ -1479,7 +1479,7 @@
     ],
     [
       "Mostaza Danica x 8 gr",
-      8630,
+      8660,
       "INDIVIDUALES"
     ],
     [
@@ -1499,7 +1499,7 @@
     ],
     [
       "Ketchup Danica x 8 gr",
-      10140,
+      10180,
       "INDIVIDUALES"
     ],
     [
@@ -1794,7 +1794,7 @@
     ],
     [
       "Lucchetti codito x 500 gr",
-      1480,
+      1520,
       "FIDEOS Y ARROCES"
     ],
     [
@@ -1834,7 +1834,7 @@
     ],
     [
       "Lucchetti mostachol x500gr",
-      1480,
+      1520,
       "FIDEOS Y ARROCES"
     ],
     [
@@ -1859,12 +1859,12 @@
     ],
     [
       "Luc. penne rigate x 500 gr",
-      1480,
+      1520,
       "FIDEOS Y ARROCES"
     ],
     [
       "Lucchetti spaghetti x500gr",
-      1480,
+      1520,
       "FIDEOS Y ARROCES"
     ],
     [
@@ -1874,7 +1874,7 @@
     ],
     [
       "Lucchetti tirabuzón x500gr",
-      1480,
+      1520,
       "FIDEOS Y ARROCES"
     ]
   ]
